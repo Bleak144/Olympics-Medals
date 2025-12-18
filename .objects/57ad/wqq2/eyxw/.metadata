@@ -1,0 +1,13 @@
+﻿{
+  "Name": "2024 Summer Olympics medal table - Wikipedia ",
+  "Type": "Screen",
+  "Id": "eyxwKbiGwk2uxyUSOAGNug",
+  "Reference": "v0RK96VfTUKAqXLEPDcxSg/eyxwKbiGwk2uxyUSOAGNug",
+  "ParentRef": "v0RK96VfTUKAqXLEPDcxSg/wqq2byZDLkicYIqKOUq1yg",
+  "Created": "2025-12-11T18:25:41.5502465Z",
+  "Updated": "2025-12-11T18:25:41.5502465Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

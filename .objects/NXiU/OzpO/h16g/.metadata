@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome 2024 Summer Olympics medal table - Wik",
+  "Type": "Screen",
+  "Id": "h16gUGsj2USlXFrE7a7KwA",
+  "Reference": "v0RK96VfTUKAqXLEPDcxSg/h16gUGsj2USlXFrE7a7KwA",
+  "ParentRef": "v0RK96VfTUKAqXLEPDcxSg/OzpOE2O8n06H9TGpKdnWYw",
+  "Created": "2025-12-11T18:29:23.4282465Z",
+  "Updated": "2025-12-11T18:29:23.4282465Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

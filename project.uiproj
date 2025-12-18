@@ -1,0 +1,6 @@
+{
+  "Name": "OlympycsMedalData",
+  "ProjectType": "Process",
+  "Description": "Web Scrapping",
+  "MainFile": "Main.xaml"
+}

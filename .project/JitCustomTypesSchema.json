@@ -1,0 +1,139 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_3",
+        "hash": "NExtractDataGeneric`1_3|DataTable|u8DMK41KTSmhWZMY9D91caWNYMR9IPvfj9iUnXmEkM",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Nation",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Gold",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Silver",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Bronze",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_3|DataTable|pwp5tkbnMHJzcLtYblS1urlC4IioI83VmHOYEABA",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_5",
+        "hash": "NExtractDataGeneric`1_5|DataTable|OsF3KY1sh6m5czaMZnkXdAUTHfl6XQBXCCirLNZXe8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "NOC",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Gold",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Silver",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Bronze",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_5|DataTable|5LqpjZPKcXhUw88C51Y7CVMCiTAOQm77hIbUR6Vgw",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_6",
+        "hash": "NExtractDataGeneric`1_6|DataTable|2MQqbUsak0LYrYeEjKDfXzlOFYHMShBksGTbqDMBR4",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Rank",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Gold",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Silver",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Bronze",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Total",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_6|DataTable|pE99LxWFUtgigg6MksJrrY2TRCijajXJ7PdWfB64lg",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 4,
+        "idRef": "NExtractDataGeneric`1_7",
+        "hash": "NExtractDataGeneric`1_7|DataTable|OsF3KY1sh6m5czaMZnkXdAUTHfl6XQBXCCirLNZXe8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "NOC",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Gold",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Silver",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Bronze",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable4",
+        "hash": "NExtractDataGeneric`1_7|DataTable|5LqpjZPKcXhUw88C51Y7CVMCiTAOQm77hIbUR6Vgw",
+        "assemblyName": "Studio.Generated.TypedDataTable4"
+      }
+    }
+  ]
+}
